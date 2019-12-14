@@ -4,7 +4,6 @@ Welcome to the MazeRunner wiki!
      Mazerun is a game that lets the player control a square as it makes its way through a maze. The goal of the game is to get to the blue square to finish the level without touching any of the walls. Touching a wall will result in a "GAME OVER" screen. Mazerun has 2 levels that are 2 different mazes. Level 1 is a typical maze without any gimmicks. The player merely needs to move through the maze without touching any walls and make it to the end where they touch the blue square for a "WIN!" screen. Level 2 is a maze with 4 moving walls. This was to add something different to the maze and make it more entertaining to play while slightly increasing the difficulty. The player is able to move their square by using 4 buttons on the DE2-115 board. They are the 4 pushbuttons, or KEY3, 2, 1, and 0, on the bottom right part of the board. From left to right the controls are, "Up, Down, Left, and Right."
 
 **MazeRun.v**
-
      This was the main function of the program, which connected all other modules together. Each other module written for the program . Here, the colors are selected for our player and our borders and walls. The VGA control module is also activated and connected to the other modules.
 
 **Collision.v**
